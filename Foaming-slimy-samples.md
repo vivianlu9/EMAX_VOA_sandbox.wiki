@@ -14,9 +14,7 @@ Foaming samples cannot be prepared at 1x (25mL) because they'll contaminate the 
 
 Slimy samples mostly follow the same logic as foaming ones. We prepare at 5x (5.0mL) first and analyze it to see if the IS responses are passing. If it still fails, we prepare at 10x (2.5mL) and so on until the IS responses are passing.
 
-***
-
-### Notes
+## Notes
 * If a sample is foaming or slimy, ALWAYS make a note of it in the case narrative. Take note of physical characteristics of the sample, if possible (ex: cloudy white sample, slimy).
 * You don't have to start at 5x and work your way down when running dilutions. If you prepare it at 5x and the sample is still very bubbly even before purging, don't run it because it'll damage/contaminate the instrument. Use your best judgement when running the samples and always ask if you're not sure.
 * The sample is being run at a dilution factor, but we don't report this as a dilution. We report this as an initial run.
