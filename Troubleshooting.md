@@ -61,4 +61,4 @@ These are less common, but may also happen:
 
 ## The tune check keeps failing?!?!?!
 
-Fixing this depends on what is is failing specifically. Most of the time, retuning the instrument will solve the problem. Depending on the instrument, you may also be able to fine-tune the dynamically ramped parameters to adjust specific ions. 
+Fixing this depends on what is is failing specifically. Most of the time, [retuning](https://github.com/vivianlu9/EMAX_VOA/wiki/Tuning-the-Instrument) the instrument will solve the problem. Depending on the instrument, you may also be able to fine-tune the dynamically ramped parameters to adjust specific ions. 
