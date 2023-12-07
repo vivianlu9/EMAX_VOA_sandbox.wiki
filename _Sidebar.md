@@ -1,8 +1,8 @@
 # Home
-* [Introduction][Introduction]
-* [Overview][Overview]
-* [Environmental Data Analysis][Environmental Data Analysis]
+* [Introduction][intro]
+* [Overview][overview]
+* [Environmental Data Analysis][dataanalysis]
 
-[Introduction]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
-[Overview]: https://github.com/vivianlu9/EMAX_VOA/wiki/Overview-of-Work-Station
-[Environmental Data Analysis]: https://github.com/vivianlu9/EMAX_VOA/wiki/Environmental-Data-Analysis
+[intro]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
+[overview]: https://github.com/vivianlu9/EMAX_VOA/wiki/Overview-of-Work-Station
+[dataanalysis]: https://github.com/vivianlu9/EMAX_VOA/wiki/Environmental-Data-Analysis
