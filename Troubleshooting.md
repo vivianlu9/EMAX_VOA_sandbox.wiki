@@ -51,7 +51,14 @@ Sometimes the autosampler will move the vial to the soil cup but there was a pro
 
 If the responses are significantly lower than usual, it's most likely one of three possibilities:
 1. Bad IS/SS spike
-2. Plugged needle
+2. [Low purge flow](https://github.com/vivianlu9/EMAX_VOA/wiki/Purge-Flow)
 3. [Foaming sample or matrix interference](https://github.com/vivianlu9/EMAX_VOA/wiki/Foaming-slimy-samples)
 
-If the sample itself looks clean but the IS responses are failing, it's likely because the autosampler needle is plugged. This can happen for a variety of reasons (usually because the samples being purged had sediment at the bottom that clogged the needle). To determine whether this is the case, get the [flowmeter] and purge any vial (I usually test this with a BFB vial). You do not need to bake the trap out before testing this, because you'll have to bake it out after purging the test anyway.
+These are less common, but may also happen:
+
+4. Concentrator isn't heating up (likely a fuse or electrical issue)
+5. Column is broken (big big problem if it happens, but exceptionally rare)
+
+## The tune check keeps failing?!?!?!
+
+Fixing this depends on what is is failing specifically. Most of the time, retuning the instrument will solve the problem. Depending on the instrument, you may also be able to fine-tune the dynamically ramped parameters to adjust specific ions. 
