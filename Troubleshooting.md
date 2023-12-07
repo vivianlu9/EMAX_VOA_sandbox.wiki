@@ -52,10 +52,6 @@ Sometimes the autosampler will move the vial to the soil cup but there was a pro
 If the responses are significantly lower than usual, it's most likely one of three possibilities:
 1. Bad IS/SS spike
 2. Plugged needle
-3. Foaming sample or matrix interference
-
-To determine which one is the problem, check the sample itself. If you shake the sample and there are massive bubbles that linger (think soapy water bubbles), the sample is most likely foaming. If you're not sure whether a sample is foaming or not, you can show Diem and ask. Running a foaming sample can sometimes contaminate the trap/water management/GC. If the sample is too foamy to run safely, the instrument will halt the run and pop an error code in the instrument log. Usually the data will look like a complete mess with extremely large peaks and significantly shifted retention times.
-
-[example of foaming sample data]
+3. [Foaming sample or matrix interference](https://github.com/vivianlu9/EMAX_VOA/wiki/Foaming-slimy-samples)
 
 If the sample itself looks clean but the IS responses are failing, it's likely because the autosampler needle is plugged. This can happen for a variety of reasons (usually because the samples being purged had sediment at the bottom that clogged the needle). To determine whether this is the case, get the [flowmeter] and purge any vial (I usually test this with a BFB vial). You do not need to bake the trap out before testing this, because you'll have to bake it out after purging the test anyway.
