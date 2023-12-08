@@ -45,7 +45,7 @@ Before you start any form generation, you need to generate a `.CCL` file for all
 1. Run `VOF1`.
 * This generates the forms that show target analyte recovery vs. the PSR as well as surrogate recoveries
 * Follow the prompts. If everything is copied correctly, the program should generate the forms automatically.
-> FOR SOIL ONLY: If processing a soil folder that had EXTRA methanol dilutions (J, K, etc.), there will be an prompt where you need to add extra lines for methanol in the `PREP.DAT` file so the program knows to process the extra diltuions. In general though, just leave the soil folders for Bill to process.
+> Soil only: If processing a soil folder that had EXTRA methanol dilutions (J, K, etc.), there will be an prompt where you need to add extra lines for methanol in the `PREP.DAT` file so the program knows to process the extra diltuions. In general though, just leave the soil folders for Bill to process.
 2. Run `F1P` ONLY if the folder has dilutions.
 * This generates a form that combines the data from the inital run and dilution(s), if applicable.
 3. Run `VOF3`.
@@ -66,7 +66,7 @@ Before you start any form generation, you need to generate a `.CCL` file for all
 2. Print Form 1 files.
 * Normally when I print the Form 1 files I use the command `VPRINT [SDG letter].txt` so it doesn't end up printing too many extra pages we don't need.
 * You don't need to print Form 1 for the L, C, M or S.
-* If you ran F1P, print the .P form too (`VPRINT *.P`).
+* If you ran `F1P`, print the `.P` form too (`VPRINT *.P`).
 3. Print Form 3 files (`VPRINT *.LD1` and `VPRINT *.SD1`).
 4. Print Form 1 for the instrument blank (ex: `VPRINT VO67K06B.TXT`).
 5. Print `F5*.*`.
@@ -86,4 +86,5 @@ Before you start any form generation, you need to generate a `.CCL` file for all
 4. The `.CHR` sheet goes on top of everything.
 5. Place all of the run logs behind the Analytical Logs divider.
 * This includes the run log(s) for the ICAL(s).
+> Soil only: Place the extraction logs behind the Extraction Logs divider. If the folder doesn't have one, you can get the divider from the main table where all the dividers are kept.
 6. Initial the front of the folder with the date you processed the folder, then bring the folder to Data Entry for second review.
