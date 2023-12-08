@@ -55,7 +55,8 @@ Before you start any form generation, you need to generate a `.CCL` file for all
 * Do NOT do this before running `VOF1` or else you'll get an error when trying to run the command.
 * Alternatively, move the midpoint RR file to a new folder inside the method folder, then move it back out once you run `VOF1`.
 4. Run `VOF5F8`.
-* This generates the forms that show BFB injection time/recoveries/analysis times as well as the form that shows IS recoveries for all data being reported that day.
+* `F5` generates the tune check form and summarizes all QC/samples run using that tune check.
+* `F8` generates the QC/samples summary with IS recoveries and flags data where the IS responses were failing.
 5. Run `LABCHRN1`.
 * This generates a form that summarizes the samples and LCS data that was run for each day as well as denotes samples analyzed on different instruments, if applicable.
 * When it asks for method, input the name of the method folder.
