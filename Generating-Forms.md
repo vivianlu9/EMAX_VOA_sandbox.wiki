@@ -45,7 +45,7 @@ Before you start any form generation, you need to generate a `.CCL` file for all
 1. Run `VOF1`.
 * This generates the forms that show target analyte recovery vs. the PSR as well as surrogate recoveries
 * Follow the prompts. If everything is copied correctly, the program should generate the forms automatically.
-> Soil only: If processing a soil folder that had EXTRA methanol dilutions (J, K, etc.), there will be an prompt where you need to add extra lines for methanol in the `PREP.DAT` file so the program knows to process the extra diltuions. In general though, just leave the soil folders for Bill to process.
+> **Soil only:** If processing a soil folder that had EXTRA methanol dilutions (J, K, etc.), there will be an prompt where you need to add extra lines for methanol in the `PREP.DAT` file so the program knows to process the extra diltuions. In general though, just leave the soil folders for Bill to process.
 2. Run `F1P` ONLY if the folder has dilutions.
 * This generates a form that combines the data from the inital run and dilution(s), if applicable.
 3. Run `VOF3`.
@@ -86,5 +86,5 @@ Before you start any form generation, you need to generate a `.CCL` file for all
 4. The `.CHR` sheet goes on top of everything.
 5. Place all of the run logs behind the Analytical Logs divider.
 * This includes the run log(s) for the ICAL(s).
-> Soil only: Place the extraction logs behind the Extraction Logs divider. If the folder doesn't have one, you can get the divider from the main table where all the dividers are kept.
+> **Soil only:** Place the extraction logs behind the Extraction Logs divider. If the folder doesn't have one, you can get the divider from the main table where all the dividers are kept.
 6. Initial the front of the folder with the date you processed the folder, then bring the folder to Data Entry for second review.
