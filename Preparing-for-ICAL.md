@@ -22,3 +22,7 @@ Prepare tests at LOD levels for the analysis being calibrated. You should be abl
 [insert pic of LOD here]
 
 If you can't see the qualifier ion at the current settings, you may need to increase the EM. Alternatively, you may need to lower the threshold for the specific runtime, but we don't usually need to adjust those settings.
+
+***
+
+[**Running ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Running-ICAL)
