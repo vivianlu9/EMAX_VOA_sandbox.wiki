@@ -1,4 +1,4 @@
-# How does ICAL work?
+## How does ICAL work?
 
 For most ICALs, we spike standards into water at ten different concentrations (levels). The minimum amount of levels you need for an ICAL is five (six if you're using a quadratic curve), and you need *at least* one level before and after your midpoint. The level concentrations are the same for every instrument that runs the specific method. These concentrations are selected based on quarterly verification requirements as well as project-specific requirements at the time of running the calibration.
 
