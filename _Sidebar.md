@@ -2,11 +2,14 @@
 * [Introduction][intro]
 * [Overview][overview]
 
-# Computer Stuff
-* [Environmental Data Analysis][dataanalysis]
-* [Lab Backup][labbkup]
+# Sample Analysis
 * [ICAL][ICAL]
 * [Troubleshooting][troubleshooting]
+
+# Processing Reports
+* [Environmental Data Analysis][dataanalysis]
+* [Lab Backup][labbkup]
+* [Processing Folders][formgeneration]
 
 [intro]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
 [overview]: https://github.com/vivianlu9/EMAX_VOA/wiki/Overview-of-Work-Station
@@ -14,3 +17,4 @@
 [ICAL]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
 [troubleshooting]:https://github.com/vivianlu9/EMAX_VOA/wiki/Troubleshooting
 [labbkup]: https://github.com/vivianlu9/EMAX_VOA/wiki/Lab-Backup
+[formgeneration]: https://github.com/vivianlu9/EMAX_VOA/wiki/Generating-Forms
