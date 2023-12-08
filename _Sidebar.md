@@ -1,7 +1,10 @@
 # Home
 * [Introduction][intro]
 * [Overview][overview]
+
+# Computer Stuff
 * [Environmental Data Analysis][dataanalysis]
+* [Lab Backup][labbkup]
 * [ICAL][ICAL]
 * [Troubleshooting][troubleshooting]
 
@@ -10,3 +13,4 @@
 [dataanalysis]: https://github.com/vivianlu9/EMAX_VOA/wiki/Environmental-Data-Analysis
 [ICAL]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
 [troubleshooting]:https://github.com/vivianlu9/EMAX_VOA/wiki/Troubleshooting
+[labbkup]: https://github.com/vivianlu9/EMAX_VOA/wiki/Lab-Backup
