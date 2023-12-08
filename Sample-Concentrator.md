@@ -108,3 +108,7 @@ The primary maintenance you'll be performing on the concentrators is changing th
 14. Reinsert the temperature sensors into the water management *before* tightening the nut on the top of the transfer line.
 > You can't reinsert the temperature sensors once you replace the nut on top, so save yourself the hassle of redoing this by putting the sensors back first.
 15. Run a test purge to test the purge flow and check for leaks using the leak detector.
+
+## Changing Transfer Line
+
+This is normally done by Diem or Robert. We tend to do this as a last resort because transfer line wire is expensive.
