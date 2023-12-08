@@ -2,7 +2,7 @@
 * [Introduction][intro]
 * [Overview][overview]
 * [Environmental Data Analysis][dataanalysis]
-* [ICAL]
+* [ICAL][ICAL]
 * [Troubleshooting][troubleshooting]
 
 [intro]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
