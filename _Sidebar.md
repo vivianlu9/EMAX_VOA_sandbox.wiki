@@ -8,7 +8,7 @@
 
 # Processing Reports
 * [Environmental Data Analysis][dataanalysis]
-* [Lab Backup][labbkup]
+* [Data Backup][labbkup]
 * [Form Generation][formgeneration]
 
 [intro]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
