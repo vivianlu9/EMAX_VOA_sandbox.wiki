@@ -1,6 +1,6 @@
 # Types of Concentrators
 
-There are three different types concentrators in this lab. You're mostly going to be working with the other two since the third type is only used on F4 and that instrument only runs soil samples. The main two you'll be working with are these:
+There are three different types concentrators in this lab. The main two you'll be working with are these:
 
 [insert picture of concentrators here; combine into one image file if possible]
 
@@ -82,5 +82,29 @@ The primary maintenance you'll be performing on the concentrators is changing th
 ## Changing Water Management (4560 only)
 
 1. Lower the valve and transfer line temperatures to ~40°C (just enough so you can touch it without burning yourself).
-2. Remove the concentrator cover and valve cover (if needed).
-3. 
+[pic of where to find settings]
+2. Turn off the concentrator, then remove the concentrator cover and valve cover (if needed).
+[pic]
+3. Use a 1/4-in. and a 7/16-in. wrench to unscrew the transfer line connecting the water management to the valve.
+[pic]
+4. Remove the sensors inside the water management.
+[pic]
+5. Remove the trap.
+6. Remove these nuts using a wrench. These hold the water management in place.
+[pic]
+> Do NOT lose the insulator. We don't have replacements for this.
+[pic]
+7. Remove the water management from the concentrator. Loosen the hex bolts and remove the water management from the shield.
+9. Remove the square insulator from the water management (you can use a wrench for this or remove it by hand).
+[pic]
+10. Replace the square insulator and shield on the new water management.
+11. Reinsert the water management into the concentrator and replace the insulator and nut before tightening.
+> The square insulator needs to be placed so that when you reinsert the water management into the concentrator, this part faces straight up (or at least as straight as you can manage).
+12. Reinsert the trap.
+13. Reinsert the screw for the transfer line into the valve. Make sure there are no gaps when reinserting the screw. 
+> I find it easier to thread the screw while you're still behind the concentrator since it's easier to see what you're doing.
+
+> This part tends to be the spot where you find helium leaks later. This is why it's important to check for gaps.
+14. Reinsert the temperature sensors into the water management *before* tightening the nut on the top of the transfer line.
+> You can't reinsert the temperature sensors once you replace the nut on top, so save yourself the hassle of redoing this by putting the sensors back first.
+15. Run a test purge to test the purge flow and check for leaks using the leak detector.
