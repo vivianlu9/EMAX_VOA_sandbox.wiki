@@ -26,3 +26,7 @@ If you can't see the qualifier ion at the current settings, you may need to incr
 ***
 
 [**Running ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Running-ICAL)
+
+[**Processing ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Processing-ICAL)
+
+[**Finalizing ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Finalizing-ICAL)
