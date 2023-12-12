@@ -56,3 +56,9 @@ For all ICALs *except* 8260SIM we use SmartWater to prepare the levels because c
 I usually prepare levels in sets of two. For example, I prepare levels 3 and 4 when the second level is purging. You can also do it one at a time, but I prefer doing them in sets to minimize the amount of times I need to get up. Don't prepare all of the levels at once unless you're running the ICAL overnight because some compounds (vinyl acetate, 2,2-dichloropropane) degrade over time.
 
 For some methods (524.2, APP IX, and 8260 sodium bisulfate) however, this is not possible because certain compounds (styrene, methyl/vinyl acetate, pentachloroethane) will degrade if prepared too early. For those methods, it's better to prepare each level as late as possible so it can be purged and analyzed immediately after preparation.
+
+***
+
+[Preparing for ICAL](https://github.com/vivianlu9/EMAX_VOA/wiki/Preparing-for-ICAL)
+[Processing ICAL](https://github.com/vivianlu9/EMAX_VOA/wiki/Processing-ICAL)
+[Finalizing ICAL](https://github.com/vivianlu9/EMAX_VOA/wiki/Finalizing-ICAL)
