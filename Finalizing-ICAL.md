@@ -85,6 +85,6 @@ _(Special multipliers ** is always 0, not really sure what it refers to tbh)_
 
 [**Preparing for ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Preparing-for-ICAL)
 
-[**Processing ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Processing-ICAL)
+[**Running ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Running-ICAL)
 
-[**Finalizing ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Finalizing-ICAL)
+[**Processing ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Processing-ICAL)
