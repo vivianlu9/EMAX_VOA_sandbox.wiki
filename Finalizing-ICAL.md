@@ -57,7 +57,7 @@ _(Special multipliers ** is always 0, not really sure what it refers to tbh)_
 
 ## Generating ICALMAX form 
 > ONLY for quadratic curves
-14. Run `ICALMAX` 
+14. Run `ICALMAX`. Follow prompts.
 * The program is VERY specific when asking for the path. You NEED to add the \ at the end when specifying the path.
 > Ex: `R:\CAL\8260\[YEAR]\[ICAL NAME]` will NOT work because you need the `\` at the end. The correct way to type it is `R:\CAL\8260\[YEAR]\[ICAL NAME]\`
 
@@ -80,3 +80,11 @@ _(Special multipliers ** is always 0, not really sure what it refers to tbh)_
 20. Run `VPRINT *.MAX` (if applicable).
 * `.MAX` should be printed horizontally (set orientation to `L`, set lines to `70`). 
 * Printing it vertically causes the lines to get cut off.
+
+***
+
+[**Preparing for ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Preparing-for-ICAL)
+
+[**Processing ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Processing-ICAL)
+
+[**Finalizing ICAL**](https://github.com/vivianlu9/EMAX_VOA/wiki/Finalizing-ICAL)
