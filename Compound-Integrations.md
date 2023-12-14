@@ -1,18 +1,13 @@
-## When to do this?
-Normally, you'd adjust integrations when processing ICAL because the ICAL is supposed to act as your baseline for identifying compounds. Over time, compound elution tends to shift and peak recovery can be affected as a result of instrument/component wear. Sometimes, this can cause peaks to split and as a result, the program only integrates a portion of a peak instead of the entire peak. 
-
-For samples, you can manually integrate the peak but for QC we don't manually integrate the peaks because the QC is supposed to be a reference for how the compound recovery appears on the instrument that day. If the peak isn't integrating properly, then we need to troubleshoot - in theory anyway. **This is only meant to be used for ICAL/QC. If it's a sample, just manually integrate the peak (it's way easier).**
-
-There are two ways to adjust compound integrations:
+# Peak Integration
+Peaks should be integrated completely from end to end. Sometimes extremely large peaks will have tailing, which is fine as long as the majority of the peak is integrated. However, over time compounds can shift and peak recovery can be affected as a result of instrument/component wear. Sometimes, this can cause peaks to split and as a result, the program only integrates a portion of a peak instead of the entire peak. This can be remedied using two methods:
 1. Adjusting retention time windows
 2. Adjusting integration parameters
 
-### Retention time windows
-Sometimes compounds aren't integrating properly because the retention time window is either cutting off the peak or the compound is being misidentified as an adjacent peak (common with isomers). Adjusting the retention time window so it focuses on a specific peak within the time frame solves the issue with some caveats.
+## Retention time windows (ICAL)
+Sometimes compounds aren't integrating properly because the retention time window is either cutting off the peak or the compound is being misidentified as an adjacent peak (common with isomers). Adjusting the retention time window so it focuses on a specific peak within the time frame usually solves the issue. **These steps are meant to be followed when processing ICAL only.** If you need to adjust the peak integrations for QC, read here.
 
-> Adjusting this **will** change the update time for your ICAL method. Back up your ICAL before you do this (if using for QC).
 1. Go to `InitCal > Edit Compounds > [compound name]`.
-2. Under "Extract signals from" adjust the retention time as needed. Save and close, but do **NOT** save method.
+2. Under "Extract signals from" adjust the retention time as needed. Save and close.
 
 ![image](https://github.com/vivianlu9/EMAX_VOA/assets/153040655/600ce966-cdfa-46d7-be24-affe2699d8cd)
 
