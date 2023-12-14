@@ -3,6 +3,7 @@
 * [Overview][overview]
 
 # Sample Analysis
+* [VOA Analysis Methods][VOA]
 * [ICAL][ICAL]
 * [Troubleshooting][troubleshooting]
 
@@ -17,4 +18,5 @@
 [ICAL]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
 [troubleshooting]:https://github.com/vivianlu9/EMAX_VOA/wiki/Troubleshooting
 [labbkup]: https://github.com/vivianlu9/EMAX_VOA/wiki/Lab-Backup
-[formgeneration]: https://github.com/vivianlu9/EMAX_VOA/wiki/Generating-Forms
+[formgeneration]: https://github.com/vivianlu9/EMAX_VOA/wiki/Generating-Forms\
+[VOA]: https://github.com/vivianlu9/EMAX_VOA/wiki/VOA-Analysis-Methods
