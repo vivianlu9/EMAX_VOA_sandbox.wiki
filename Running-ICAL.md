@@ -49,7 +49,117 @@ b) sometimes ICAL levels are spiked at different concentrations than expected.
 
 The run log should have either one or two columns with numbers written down in each line. These numbers are the amount of standard spiked (in μL) for each level. A / B columns mean there were two different amounts spiked depending on the standard concentration. A / B should be defined somewhere on the run log.
 
-For all ICALs *except* 8260SIM we use SmartWater to prepare the levels because compound degradation is slower with this water vs. DI water (I assume because it's distilled vs. deionized). We don't use SmartWater for 8260SIM because m,p-xylenes recovery is negatively affected (apparently).
+<details><summary>For 8260 25mL:</summary>
+
+> Spike **1.0uL IS (250ppm)** for all levels.
+
+**A (250ppm):** GAS, CS2, 4-ADD (250/6250ppm), SS, FREON, FREON114, TAA-224 (250/1250ppm)
+
+**B:** 8260 (50/1250ppm), KET-AA (250ppm)
+
+| Level | A (uL) | B (uL) |
+| :---: | :---: | :---: |
+| 1 | 0.03 | 0.15 |
+| 2 | 0.05 | 0.25 |
+| 3 | 0.1 | 0.5 |
+| 4 | 0.2 | 1.0 |
+| 5 | 0.5 | 2.5 |
+| 6 | 1.0 | 5.0 |
+| 7 | 2.0 | 10 |
+| 8 | 3.0 | 15 |
+| 9 | 5.0 | 25 |
+| 10 | 10 | 50 |
+
+</details>
+
+<details><summary>For APP IX 25mL:</summary>
+
+> Can spike **1.0uL IS (250ppm)** _or_ **5.0uL IS/SS (50ppm)** for all levels.
+
+**Std:** APP IX (250/2.5/5kppm), FREON (250ppm), 4-ADD (250/6250ppm)
+
+| Level | Std (uL) |
+| :---: | :---: |
+| 1 | 0.05 |
+| 2 | 0.1 |
+| 3 | 0.2 |
+| 4 | 0.4 |
+| 5 | 1.0 |
+| 6 | 3.0 |
+| 7 | 5.0 |
+| 8 | 10 |
+
+</details>
+
+<details><summary>For 524.2:</summary>
+
+> Spike 1.0uL **IS (524.2) (250ppm)** for all levels.
+
+**A (250ppm):** GAS, CS2, SS
+
+**B:** 8260 (50/1250ppm), KET-AA (250ppm)
+
+| Level | A (uL) | B (uL) |
+| :---: | :---: | :---: |
+| 1 | 0.03 | 0.15 |
+| 2 | 0.05 | 0.25 |
+| 3 | 0.1 | 0.5 |
+| 4 | 0.2 | 1.0 |
+| 5 | 0.5 | 2.5 |
+| 6 | 1.0 | 5.0 |
+| 7 | 2.0 | 10 |
+| 8 | 3.0 | 15 |
+| 9 | 5.0 | 25 |
+| 10 | 10 | 50 |
+
+</details>
+
+<details><summary>For 8260 5.0g/5.0mL:</summary>
+
+*NaHSO4:* Use preweighed 5.0g SoBi w/ stir bar for each level.
+
+*MeOH:* Add additional methanol so that total amount of MeOH in each level = 100uL.
+
+> Spike 1.0uL **IS (250ppm)** for all levels.
+
+**A (250ppm):** GAS, CS2, KET-4ADD (250/1250/2500ppm), SS, (FREON, FREON114, TAA-224)
+
+**B:** 8260 (50/500ppm)
+
+| Level | A (uL) | B (uL) | +MeOH (uL) |
+| :---: | :---: | :---: | :---: |
+| 1 | 0.02 | 0.10 | 100 |
+| 2 | 0.04 | 0.20 | 100 |
+| 3 | 0.1 | 0.5 | 100 |
+| 4 | 0.2 | 1.0 | 100 |
+| 5 | 0.4 | 2.0 | 100 |
+| 6 | 1.0 | 5.0 | 100 |
+| 7 | 2.0 | 10 | 80 |
+| 8 | 4.0 | 20 | 60 |
+| 9 | 6.0 | 30 | 40 |
+| 10 | 10 | 50 | 0 |
+
+> We usually prepare KET-AA & 4-ADD as a single mix when running soil ICAL because the concentrated mix allows for better recoveries for the 8260 compounds. TL;DR analyzing more than ~120uL of MeOH in a sample will cause compounds to saturate, especially the ones that elute later in the run.
+</details>
+
+<details><summary>For 8260SIM (25mL):</summary>
+> Spike 2.5uL **IS (5.0ppm)** for all levels.
+Std (5.0ppm): SIM, SS
+
+| Level | Std (uL) |
+| :---: | :---: |
+| 1 | 0.1 |
+| 2 | 0.25 |
+| 3 | 0.5 |
+| 4 | 1.0 |
+| 5 | 2.5 |
+| 6 | 5.0 |
+| 7 | 10 |
+| 8 | 25 |
+
+</details>
+
+For all ICALs *except* 8260SIM we use SmartWater to prepare the levels because compound recovery is better with SmartWater.
 
 ## When to prepare each level
 
