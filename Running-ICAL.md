@@ -129,7 +129,7 @@ The run log should have either one or two columns with numbers written down in e
 **B:** 8260 (50/500ppm)
 
 | Level | 8260 (ppb) | KET-AA (ppb) | TBA/2-butanol (ppb) | A (uL) | B (uL) | +MeOH (uL) |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | 1.0 | 5.0 | 10 |0.02 | 0.10 | 100 |
 | 2 | 2.0 | 10 | 20 | 0.04 | 0.20 | 100 |
 | 3 | 5.0 | 25 | 50 | 0.1 | 0.5 | 100 |
