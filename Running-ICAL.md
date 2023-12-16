@@ -148,10 +148,10 @@ The run log should have either one or two columns with numbers written down in e
 
 > Spike 1.0uL **624 IS (150ppm)** for all levels.
 
-**A:** GAS (250ppm)
-**B:** KET-AA (250ppm)
-**C:** 624 (50ppm)
-**D:** SS (150ppm)
+* **A:** GAS (250ppm)
+* **B:** KET-AA (250ppm)
+* **C:** 624 (50ppm)
+* **D:** SS (150ppm)
 
 | Level | 624 (ppb) | AA (ppb) | A (uL) | B (uL) | C (uL) | D (uL) |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
