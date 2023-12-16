@@ -16,20 +16,26 @@ Also make sure to change the DataAcq method in the sequence before starting (*do
 > I don't use HCl water for the BFB because I don't think it makes a difference in the results and I never found anything specifically saying you had to in the SOP, but you can use HCl water if you want.
 
 ## Standards
-The standards for 524.2 are the same as the 8260 standards except for the IS/SS. We keep the IS/SS standards for 524.2 in a separate box on the third shelf in the standards freezer (it's in the same box as the 624 standards). The IS is labeled fluorobenzene (2000ppm) and the SS is labeled 524.2 surrogate std (2000ppm). 
+The standards for 524.2 are the same as the 8260 standards except for the IS/SS. We keep the IS/SS standards for 524.2 in a separate box on the third shelf in the standards freezer (it's in the same box as the 624 standards).
 
 I only prepare 2.0mL at a time because it's not used frequently and the IS/SS tends to perform worse the older it is, so only prepare it if you need it immediately. 
 
-To prepare IS/SS (50ppm, 2.0mL):
-* fluorobenzene mix (2000ppm, 50uL)
-* 524.2 surr std mix (2000ppm, 50uL)
+To prepare IS/SS (50ppm):
+
+| Std | Conc (ppm) | Amt (uL) |
+| :---: | :---: | :---: |
+| fluorobenzene mix | 2000 | 50 |
+| 524.2 surr std mix | 2000 | 50 |
 
 The standard amounts spiked for 524.2 the same as 8260. To spike QC (assuming usual concentrations):
-* 5.0uL IS/SS (524.2)
-* 5.0uL 8260 (1°, 2°)
-* 5.0uL KET-AA (1°, 2°)
-* 1.0uL CS2 (1°, 2°)
-* 1.0uL GAS (1°, 2°)
+
+| Std | Conc (ppm) | Amt (uL) |
+| :---: | :---: | :---: |
+| IS/SS (524.2) | 50 | 5.0 |
+| 8260 (1°, 2°) | 50/1250 | 5.0 |
+| KET-AA (1°, 2°) | 250 | 5.0 |
+| GAS (1°, 2°) | 250 | 1.0 |
+| CS2 (1°, 2°) | 250 | 1.0 |
 
 > The compound list for 524.2 is a lot shorter than 8260 (73 compounds) so you don't need to spike any other standards when running this method. This includes 4 ADD, FREON, FREON114, and TAA-224.
 
