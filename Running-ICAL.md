@@ -139,7 +139,7 @@ The run log should have either one or two columns with numbers written down in e
 | 7 | 100 | 500 | 1000 | 2.0 | 10 | 80 |
 | 8 | 200 | 1000 | 2000 | 4.0 | 20 | 60 |
 | 9 | 300 | 1500 | 3000 | 6.0 | 30 | 40 |
-| 10 | |500 | 2500 | 5000 | 10 | 50 | 0 |
+| 10 | 500 | 2500 | 5000 | 10 | 50 | 0 |
 
 > We usually prepare KET-AA & 4-ADD as a single mix when running soil ICAL because the concentrated mix allows for better recoveries for the 8260 compounds. TL;DR analyzing more than ~120uL of MeOH in a sample will cause compounds to saturate, especially the ones that elute later in the run.
 </details>
