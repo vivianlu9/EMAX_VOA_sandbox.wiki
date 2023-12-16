@@ -1,6 +1,6 @@
 ## General Checklist
 
-1. Prepare new 1° and 2° standards.
+1. Prepare new IS, SS, 1° and 2° standards.
 2. Bake out a brand new trap.
 3. [Retune](https://github.com/vivianlu9/EMAX_VOA/wiki/Tuning-the-Instrument) the instrument.
 4. Test new standards to make sure they're prepared correctly.
