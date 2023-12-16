@@ -57,18 +57,18 @@ The run log should have either one or two columns with numbers written down in e
 
 **B:** 8260 (50/1250ppm), KET-AA (250ppm)
 
-| Level | A (uL) | B (uL) |
-| :---: | :---: | :---: |
-| 1 | 0.03 | 0.15 |
-| 2 | 0.05 | 0.25 |
-| 3 | 0.1 | 0.5 |
-| 4 | 0.2 | 1.0 |
-| 5 | 0.5 | 2.5 |
-| 6 | 1.0 | 5.0 |
-| 7 | 2.0 | 10 |
-| 8 | 3.0 | 15 |
-| 9 | 5.0 | 25 |
-| 10 | 10 | 50 |
+| Level | 8260 (ppb) | KET-AA (ppb) | TBA/2-butanol (ppb)| A (uL) | B (uL) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 0.3 | 1.5 | 7.5 | 0.03 | 0.15 |
+| 2 | 0.5 | 2.5 | 12.5 | 0.05 | 0.25 |
+| 3 | 1.0 | 5.0 | 25 | 0.1 | 0.5 |
+| 4 | 2.0 | 10 | 50 | 0.2 | 1.0 |
+| 5 | 5.0 | 25 | 125 | 0.5 | 2.5 |
+| 6* | 10 | 50 | 250 | 1.0 | 5.0 |
+| 7 | 20 | 100 | 500 | 2.0 | 10 |
+| 8 | 30 | 150 | 750 | 3.0 | 15 |
+| 9 | 50 | 250 | 1250 | 5.0 | 25 |
+| 10 | 100 | 500 | 2500 | 10 | 50 |
 
 </details>
 
@@ -78,16 +78,16 @@ The run log should have either one or two columns with numbers written down in e
 
 **Std:** APP IX (250/2.5/5kppm), FREON (250ppm), 4-ADD (250/6250ppm)
 
-| Level | Std (uL) |
-| :---: | :---: |
-| 1 | 0.05 |
-| 2 | 0.1 |
-| 3 | 0.2 |
-| 4 | 0.4 |
-| 5 | 1.0 |
-| 6 | 3.0 |
-| 7 | 5.0 |
-| 8 | 10 |
+| Level | APP IX/FREON (ppb) | 2-butanol (ppb) | Std (uL) |
+| :---: | :---: | :---: | :---: |
+| 1 | 0.5/5.0/10 | 12.5 | 0.05 |
+| 2 | 1.0/10/20 | 25 | 0.1 |
+| 3 | 2.0/20/40 | 50 | 0.2 |
+| 4 | 4.0/40/80 | 100 | 0.4 |
+| 5* | 10/100/200 | 250 | 1.0 |
+| 6 | 30/300/600 | 750 | 3.0 |
+| 7 | 50/500/1000 | 1250 | 5.0 |
+| 8 | 100/1000/2000 | 2500 | 10 |
 
 </details>
 
@@ -99,18 +99,18 @@ The run log should have either one or two columns with numbers written down in e
 
 **B:** 8260 (50/1250ppm), KET-AA (250ppm)
 
-| Level | A (uL) | B (uL) |
-| :---: | :---: | :---: |
-| 1 | 0.03 | 0.15 |
-| 2 | 0.05 | 0.25 |
-| 3 | 0.1 | 0.5 |
-| 4 | 0.2 | 1.0 |
-| 5 | 0.5 | 2.5 |
-| 6 | 1.0 | 5.0 |
-| 7 | 2.0 | 10 |
-| 8 | 3.0 | 15 |
-| 9 | 5.0 | 25 |
-| 10 | 10 | 50 |
+| Level | 524.2 (ppb) | KET (ppb) | TBA (ppb)| A (uL) | B (uL) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 0.3 | 1.5 | 7.5 | 0.03 | 0.15 |
+| 2 | 0.5 | 2.5 | 12.5 | 0.05 | 0.25 |
+| 3 | 1.0 | 5.0 | 25 | 0.1 | 0.5 |
+| 4 | 2.0 | 10 | 50 | 0.2 | 1.0 |
+| 5 | 5.0 | 25 | 125 | 0.5 | 2.5 |
+| 6* | 10 | 50 | 250 | 1.0 | 5.0 |
+| 7 | 20 | 100 | 500 | 2.0 | 10 |
+| 8 | 30 | 150 | 750 | 3.0 | 15 |
+| 9 | 50 | 250 | 1250 | 5.0 | 25 |
+| 10 | 100 | 500 | 2500 | 10 | 50 |
 
 </details>
 
@@ -122,43 +122,153 @@ The run log should have either one or two columns with numbers written down in e
 
 > Spike 1.0uL **IS (250ppm)** for all levels.
 
-**A (250ppm):** GAS, CS2, KET-4ADD (250/1250/2500ppm), SS, (FREON, FREON114, TAA-224)
+**A (250ppm):** GAS, CS2, KET-4ADD (250/1250/2500ppm), SS, (FREON, FREON114)
 
 **B:** 8260 (50/500ppm)
 
-| Level | A (uL) | B (uL) | +MeOH (uL) |
-| :---: | :---: | :---: | :---: |
-| 1 | 0.02 | 0.10 | 100 |
-| 2 | 0.04 | 0.20 | 100 |
-| 3 | 0.1 | 0.5 | 100 |
-| 4 | 0.2 | 1.0 | 100 |
-| 5 | 0.4 | 2.0 | 100 |
-| 6 | 1.0 | 5.0 | 100 |
-| 7 | 2.0 | 10 | 80 |
-| 8 | 4.0 | 20 | 60 |
-| 9 | 6.0 | 30 | 40 |
-| 10 | 10 | 50 | 0 |
+| Level | 8260 (ppb) | KET-AA (ppb) | TBA/2-butanol (ppb) | A (uL) | B (uL) | +MeOH (uL) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 1.0 | 5.0 | 10 |0.02 | 0.10 | 100 |
+| 2 | 2.0 | 10 | 20 | 0.04 | 0.20 | 100 |
+| 3 | 5.0 | 25 | 50 | 0.1 | 0.5 | 100 |
+| 4 | 10 | 50 | 100 | 0.2 | 1.0 | 100 |
+| 5 | 20 | 100 | 200 | 0.4 | 2.0 | 100 |
+| 6* | 50 | 250 | 500 | 1.0 | 5.0 | 100 |
+| 7 | 100 | 500 | 1000 | 2.0 | 10 | 80 |
+| 8 | 200 | 1000 | 2000 | 4.0 | 20 | 60 |
+| 9 | 300 | 1500 | 3000 | 6.0 | 30 | 40 |
+| 10 | |500 | 2500 | 5000 | 10 | 50 | 0 |
 
 > We usually prepare KET-AA & 4-ADD as a single mix when running soil ICAL because the concentrated mix allows for better recoveries for the 8260 compounds. TL;DR analyzing more than ~120uL of MeOH in a sample will cause compounds to saturate, especially the ones that elute later in the run.
 </details>
 
-<details><summary>For 8260SIM (25mL):</summary>
-> Spike 2.5uL **IS (5.0ppm)** for all levels.
-Std (5.0ppm): SIM, SS
+<details><summary>For 624/624.1:</summary>
+> Spike 1.0uL **624 IS (150ppm)** for all levels.
 
-| Level | Std (uL) |
-| :---: | :---: |
-| 1 | 0.1 |
-| 2 | 0.25 |
-| 3 | 0.5 |
-| 4 | 1.0 |
-| 5 | 2.5 |
-| 6 | 5.0 |
-| 7 | 10 |
-| 8 | 25 |
+**A:** GAS (250ppm)
+**B:** KET-AA (250ppm)
+**C:** 624 (50ppm)
+**D:** SS (150ppm)
+
+| Level | 624 (ppb) | AA (ppb) | A (uL) | B (uL) | C (uL) | D (uL) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 1.0 | 2.0 | 0.02 | 0.04 | 0.1 | 0.05 |
+| 2 | 2.0 | 4.0 | 0.04 | 0.08 | 0.2 | 0.1 |
+| 3 | 5.0 | 10 | 0.1 | 0.2 | 0.5 | 0.25 |
+| 4 | 10 | 20 | 0.2 | 0.4 | 1.0 | 0.5 |
+| 5* | 20 | 40 | 0.4 | 0.8 | 2.0 | 1.0 |
+| 6 | 50 | 100 | 1.0 | 2.0 | 5.0 | 2.5 |
+| 7 | 100 | 200 | 2.0 | 4.0 | 10 | 5.0 |
+| 8 | 200 | 400 | 4.0 | 8.0 | 20 | 10 |
 
 </details>
 
+<details><summary>For 8260SIM (25mL):</summary>
+> Spike 2.5uL **SIM IS (5.0ppm)** for all levels.
+
+**Std (5.0ppm):** SIM, SS
+
+| Level | Conc (ppt) | Std (uL) |
+| :---: | :---: | :---: |
+| 1 | 20 | 0.1 |
+| 2 | 50 | 0.25 |
+| 3 | 100 | 0.5 |
+| 4 | 200 | 1.0 |
+| 5* | 500 | 2.5 |
+| 6 | 1000 | 5.0 |
+| 7 | 2000 | 10 |
+| 8 | 5000 | 25 |
+
+</details>
+
+<details><summary>For 8260SIM (5.0g):</summary>
+> Spike 1.0uL **SIM IS (5.0ppm)** for all levels.
+
+**Std (5.0ppm):** SIM, SS
+
+| Level | Conc (ppt) | Std (uL) |
+| :---: | :---: | :---: |
+| 1 | 50 | 0.05 |
+| 2 | 100 | 0.1 |
+| 3 | 200 | 0.2 |
+| 4 | 500 | 0.5 |
+| 5* | 1000 | 1.0 |
+| 6 | 2000 | 2.0 |
+| 7 | 5000 | 5.0 |
+| 8 | 10000 | 10 |
+
+</details>
+
+<details><summary>For 1,4-dioxaneSIM (25mL):</summary>
+> Spike 5.0uL **1,4-DIOX IS (250ppm)** for all levels.
+
+**Std:** 1,4-DIOX (250ppm), SS (25ppm)
+
+| Level | 1,4-diox (ppb) | SS (ppb) | Std (uL) |
+| :---: | :---: | :---: | :---: |
+| 1 | 1.0 | 0.1 | 0.1 |
+| 2 | 2.0 | 0.2 | 0.2 |
+| 3 | 5.0 | 0.5 | 0.5 |
+| 4 | 20 | 2.0 | 2.0 |
+| 5* | 50 | 5.0 | 5.0 |
+| 6 | 100 | 10 | 10 |
+| 7 | 500 | 50 | 50 |
+
+</details>
+
+<details><summary>For 1,4-dioxaneSIM (5.0g):</summary>
+> Spike 4.0uL **1,4-DIOX IS (250ppm)** for all levels.
+
+**Use preweighed 5.0g SoBi w/ stir bar for each level.**
+
+**Std:** 1,4-DIOX (250ppm), SS (25ppm)
+
+| Level | 1,4-diox (ppb) | SS (ppb) | Std (uL) |
+| :---: | :---: | :---: | :---: |
+| 1 | 5.0 | 0.5 | 0.1 |
+| 2 | 10 | 1.0 | 0.2 |
+| 3 | 50 | 5.0 | 1.0 |
+| 4 | 100 | 10 | 2.0 |
+| 5* | 200 | 20 | 4.0 |
+| 6 | 500 | 50 | 10 |
+| 7 | 1000 | 100 | 20 |
+
+</details>
+
+<details><summary>For TCPSIM (25mL):</summary>
+> Spike 1.0uL **TCPSIM IS (2.5ppm)** for all levels.
+
+**Std (2.5ppm):** TCPSIM, SS
+
+| Level | Conc (ppt) | Std (uL) |
+| :---: | :---: | :---: |
+| 1 | 5.0 | 0.05 |
+| 2 | 10 | 0.1 |
+| 3 | 20 | 0.2 |
+| 4 | 50 | 0.5 |
+| 5* | 100 | 1.0 |
+| 6 | 500 | 5.0 |
+| 7 | 2000 | 20 |
+| 8 | 5000 | 50 |
+
+</details>
+
+<details><summary>For TCPSIM (5.0g):</summary>
+> Spike 1.0uL **TCPSIM IS (2.5ppm)** for all levels.
+
+**Std (2.5ppm):** TCPSIM, SS
+
+| Level | Conc (ppt) | Std (uL) |
+| :---: | :---: | :---: |
+| 1 | 50 | 0.1 |
+| 2 | 100 | 0.2 |
+| 3 | 200 | 0.4 |
+| 4 | 500 | 1.0 |
+| 5* | 1000 | 2.0 |
+| 6 | 2000 | 4.0 |
+| 7 | 5000 | 10 |
+
+</details>
 For all ICALs *except* 8260SIM we use SmartWater to prepare the levels because compound recovery is better with SmartWater.
 
 ## When to prepare each level
