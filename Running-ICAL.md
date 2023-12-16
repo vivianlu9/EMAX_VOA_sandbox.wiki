@@ -154,7 +154,7 @@ The run log should have either one or two columns with numbers written down in e
 **D:** SS (150ppm)
 
 | Level | 624 (ppb) | AA (ppb) | A (uL) | B (uL) | C (uL) | D (uL) |
-| :---: | :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | 1.0 | 2.0 | 0.02 | 0.04 | 0.1 | 0.05 |
 | 2 | 2.0 | 4.0 | 0.04 | 0.08 | 0.2 | 0.1 |
 | 3 | 5.0 | 10 | 0.1 | 0.2 | 0.5 | 0.25 |
