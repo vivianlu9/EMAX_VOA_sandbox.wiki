@@ -143,6 +143,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 
 <details><summary>For 624/624.1:</summary>
+
 > Spike 1.0uL **624 IS (150ppm)** for all levels.
 
 **A:** GAS (250ppm)
@@ -164,6 +165,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 
 <details><summary>For 8260SIM (25mL):</summary>
+
 > Spike 2.5uL **SIM IS (5.0ppm)** for all levels.
 
 **Std (5.0ppm):** SIM, SS
@@ -182,6 +184,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 
 <details><summary>For 8260SIM (5.0g):</summary>
+
 > Spike 1.0uL **SIM IS (5.0ppm)** for all levels.
 
 **Std (5.0ppm):** SIM, SS
@@ -200,6 +203,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 
 <details><summary>For 1,4-dioxaneSIM (25mL):</summary>
+
 > Spike 5.0uL **1,4-DIOX IS (250ppm)** for all levels.
 
 **Std:** 1,4-DIOX (250ppm), SS (25ppm)
@@ -217,6 +221,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 
 <details><summary>For 1,4-dioxaneSIM (5.0g):</summary>
+
 > Spike 4.0uL **1,4-DIOX IS (250ppm)** for all levels.
 
 **Use preweighed 5.0g SoBi w/ stir bar for each level.**
@@ -236,6 +241,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 
 <details><summary>For TCPSIM (25mL):</summary>
+
 > Spike 1.0uL **TCPSIM IS (2.5ppm)** for all levels.
 
 **Std (2.5ppm):** TCPSIM, SS
@@ -254,6 +260,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 
 <details><summary>For TCPSIM (5.0g):</summary>
+
 > Spike 1.0uL **TCPSIM IS (2.5ppm)** for all levels.
 
 **Std (2.5ppm):** TCPSIM, SS
