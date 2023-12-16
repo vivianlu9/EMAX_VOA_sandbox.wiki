@@ -1,7 +1,7 @@
 ## General Checklist
 
 1. Prepare new IS, SS, 1° and 2° standards.
-2. Bake out a brand new trap.
+2. [Bake](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Sample-Concentrator#changing-trap) out a brand new trap.
 3. [Retune](https://github.com/vivianlu9/EMAX_VOA/wiki/Tuning-the-Instrument) the instrument.
 4. Test new standards to make sure they're prepared correctly.
 5. Test the tune to make sure you can see LOD for all compounds *AND* that the tune check consistently passes. Adjust as needed.
