@@ -49,6 +49,8 @@ b) sometimes ICAL levels are spiked at different concentrations than expected.
 
 The run log should have either one or two columns with numbers written down in each line. These numbers are the amount of standard spiked (in μL) for each level. A / B columns mean there were two different amounts spiked depending on the standard concentration. A / B should be defined somewhere on the run log.
 
+> * = midpoint level
+
 <details><summary>For 8260 25mL:</summary>
 
 > Spike **1.0uL IS (250ppm)** for all levels.
