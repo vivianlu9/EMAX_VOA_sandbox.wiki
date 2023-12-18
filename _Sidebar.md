@@ -4,7 +4,8 @@
 
 # Sample Analysis
 * [VOA Analysis Methods][VOA]
-* [ICAL][ICAL]
+* [ICAL][ical]
+* [Standard Prep][stdprep]
 * [Troubleshooting][troubleshooting]
 
 # Processing Reports
@@ -15,7 +16,8 @@
 [intro]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
 [overview]: https://github.com/vivianlu9/EMAX_VOA/wiki/Overview-of-Work-Station
 [dataanalysis]: https://github.com/vivianlu9/EMAX_VOA/wiki/Environmental-Data-Analysis
-[ICAL]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
+[ical]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
+[stdprep]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Preparing-Standards
 [troubleshooting]:https://github.com/vivianlu9/EMAX_VOA/wiki/Troubleshooting
 [labbkup]: https://github.com/vivianlu9/EMAX_VOA/wiki/Lab-Backup
 [formgeneration]: https://github.com/vivianlu9/EMAX_VOA/wiki/Generating-Forms\
