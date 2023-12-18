@@ -275,3 +275,234 @@
 | :---: | :---: | :---: | :---: |
 | 1,2-dichlorotetrafluoroethane | 1000 | 500 | 250 |
 </details>
+
+## APP IX
+
+<details><summary>APP IX (1°) (250/2500/5000ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+(This is the only standard we prepare where Ibis Scientific is used for the primary standard. For all other standards, CPI is the primary.)
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| custom VOA mix 15-4 | 2000/20,000/40,000 | 250 | 250/2.5/5k |
+</details>
+
+<details><summary>APP IX (2°) (250/2500/5000ppm)</summary>
+
+(The 2-propanol standard is suspended in water, *not* methanol. You need to let the standard sit at room temperature for a few minutes so the water can melt before you can draw an aliquot, otherwise the concentration will be low.)
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| custom VOA mix 14-4 | 2000/20,000/40,000 | 250 | 250/2.5/5k |
+| 2-propanol | 50,000 | 100 | 2500 |
+</details>
+
+## 524.2
+
+<details><summary>IS (524.2) (250ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| fluorobenzene mix | 2000 | 250 | 250 |
+</details>
+
+<details><summary>SS (524.2) (250ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 524.2 surrogate standard mix | 2000 | 250 | 250 |
+</details>
+
+<details><summary>IS/SS (524.2) (50ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| fluorobenzene mix | 2000 | 50 | 50 |
+| 524.2 surrogate standard mix | 2000 | 50 | 50 |
+</details>
+
+## 624/624.1
+
+<details><summary>624 IS (150ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| purgeable IS | 20,000 | 15 | 150 |
+</details>
+
+<details><summary>624 SS (150ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 4-bromofluorobenzene / fluorobenzene / pentafluorobenzene | 20,000 | 15 | 150 |
+</details>
+
+<details><summary>624 IS/SS (150ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| purgeable IS | 20,000 | 15 | 150 |
+| 4-bromofluorobenzene / fluorobenzene / pentafluorobenzene | 20,000 | 15 | 150 |
+</details>
+
+## 8260SIM
+
+<details><summary>SIM IS (5.0ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 8260 IS 3-30 | 2500 | 4.0 | 5.0 |
+</details>
+
+<details><summary>SIM SS (5.0ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 8260A surrogate std mix | 2500 | 4.0 | 5.0 |
+</details>
+
+<details><summary>SIM IS/SS (5.0ppm)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 8260 IS 3-30| 2500 | 4.0 | 5.0 |
+| 8260A surrogate std mix | 2500 | 4.0 | 5.0 |
+</details>
+
+<details><summary>SIM (1°)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 8260 (1°) | 50 | 200 | 5.0 |
+| GAS (1°) | 250 | 40 | 5.0 |
+</details>
+
+<details><summary>SIM (2°)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 8260 (2°) | 50 | 200 | 5.0 |
+| GAS (2°) | 250 | 40 | 5.0 |
+</details>
+
+## M8260SIM
+
+<details><summary 1,4-diox IS</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 1,4-dioxane-d8 | 1000 | 500 | 250 |
+</details>
+
+<details><summary 1,4-diox SS</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 8260A surrogate std mix | 2500 | 20 | 25 |
+</details>
+
+<details><summary 1,4-diox IS/SS</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 1,4-dioxane-d8 | 1000 | 500 | 250 |
+| 8260A surrogate std mix | 2500 | 20 | 25 |
+</details>
+
+<details><summary 1,4-diox (1°)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 1,4-dioxane solution | 1000 | 500 | 250 |
+</details>
+
+<details><summary 1,4-diox (2°)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| p-dioxane | 1000 | 500 | 250 |
+</details>
+
+##TCPSIM
+
+<details><summary 123TCP IS</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 1,2,3-TCP-d5 | 1000 | 5.0 | 2.5 |
+</details>
+
+<details><summary 123TCP SS</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| toluene-d8 | 2000 | 2.5 | 2.5 |
+</details>
+
+<details><summary 123TCP IS/SS</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| 1,2,3-TCP-d5 | 1000 | 5.0 | 2.5 |
+| toluene-d8 | 2000 | 2.5 | 2.5 |
+</details>
+
+<details><summary 123TCP (1°)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| volatile organic compounds | 2000 | 2.5 | 2.5 |
+</details>
+
+<details><summary 123TCP (2°)</summary>
+
+> **Final volume: 2.0mL**
+
+| Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
+| :---: | :---: | :---: | :---: |
+| haloalkanes standard | 200 | 25 | 2.5 |
+</details>
