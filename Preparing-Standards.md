@@ -391,7 +391,7 @@
 | 8260A surrogate std mix | 2500 | 4.0 | 5.0 |
 </details>
 
-<details><summary>SIM (1°)</summary>
+<details><summary>SIM (1°) (5.0ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -401,7 +401,7 @@
 | GAS (1°) | 250 | 40 | 5.0 |
 </details>
 
-<details><summary>SIM (2°)</summary>
+<details><summary>SIM (2°) (5.0ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -413,7 +413,7 @@
 
 ## M8260SIM
 
-<details><summary>1,4-diox IS</summary>
+<details><summary>1,4-diox IS (250ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -422,7 +422,7 @@
 | 1,4-dioxane-d8 | 1000 | 500 | 250 |
 </details>
 
-<details><summary>1,4-diox SS</summary>
+<details><summary>1,4-diox SS (25ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -431,7 +431,7 @@
 | 8260A surrogate std mix | 2500 | 20 | 25 |
 </details>
 
-<details><summary>1,4-diox IS/SS</summary>
+<details><summary>1,4-diox IS/SS (250/25ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -441,7 +441,7 @@
 | 8260A surrogate std mix | 2500 | 20 | 25 |
 </details>
 
-<details><summary>1,4-diox (1°)</summary>
+<details><summary>1,4-diox (1°) (250ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -450,7 +450,7 @@
 | 1,4-dioxane solution | 1000 | 500 | 250 |
 </details>
 
-<details><summary>1,4-diox (2°)</summary>
+<details><summary>1,4-diox (2°) (250ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -461,7 +461,7 @@
 
 ## TCPSIM
 
-<details><summary>123TCP IS</summary>
+<details><summary>123TCP IS (2.5ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -470,7 +470,7 @@
 | 1,2,3-TCP-d5 | 1000 | 5.0 | 2.5 |
 </details>
 
-<details><summary>123TCP SS</summary>
+<details><summary>123TCP SS (2.5ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -479,7 +479,7 @@
 | toluene-d8 | 2000 | 2.5 | 2.5 |
 </details>
 
-<details><summary>123TCP IS/SS</summary>
+<details><summary>123TCP IS/SS (2.5ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -489,7 +489,7 @@
 | toluene-d8 | 2000 | 2.5 | 2.5 |
 </details>
 
-<details><summary>123TCP (1°)</summary>
+<details><summary>123TCP (1°) (2.5ppm)</summary>
 
 > **Final volume: 2.0mL**
 
@@ -498,7 +498,7 @@
 | volatile organic compounds | 2000 | 2.5 | 2.5 |
 </details>
 
-<details><summary>123TCP (2°)</summary>
+<details><summary>123TCP (2°) (2.5ppm)</summary>
 
 > **Final volume: 2.0mL**
 
