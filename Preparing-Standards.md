@@ -119,7 +119,7 @@
 | :---: | :---: | :---: | :---: |
 | methyl acetate | 2500 | 1000 | 250 |
 | cyclohexane | 2000 | 1250 | 250 |
-| methylcyclohexane | 2500 | 200 | 250 |
+| methylcyclohexane | 2500 | 1000 | 250 |
 | 2-butanol | 50,000 | 1250 | 6250 |
 </details>
 
