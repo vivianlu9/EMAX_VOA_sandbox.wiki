@@ -291,9 +291,9 @@
 
 <details><summary>APP IX (2°) (250/2500/5000ppm)</summary>
 
-(The 2-propanol standard is suspended in water, *not* methanol. You need to let the standard sit at room temperature for a few minutes so the water can melt before you can draw an aliquot, otherwise the concentration will be low.)
-
 > **Final volume: 2.0mL**
+
+(The 2-propanol standard is suspended in water, *not* methanol. You need to let the standard sit at room temperature for a few minutes so the water can melt before you can draw an aliquot, otherwise the concentration will be low.)
 
 | Std | Conc (ppm) | Amt (uL) | Final Conc (ppm) |
 | :---: | :---: | :---: | :---: |
