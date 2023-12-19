@@ -1,4 +1,4 @@
-## How does ICAL work?
+# How does ICAL work?
 
 For most ICALs, we spike standards into water at ten different concentrations (levels). The minimum amount of levels you need for an ICAL is five (six if you're using a quadratic curve), and you need *at least* one level before and after your midpoint. The level concentrations are the same for every instrument that runs the specific method. These concentrations are selected based on quarterly verification requirements as well as project-specific requirements at the time of running the calibration.
 
@@ -6,32 +6,30 @@ After we run the ICAL, we run an initial calibration verification (ICV) to confi
 
 If a compound fails the ICV, that compound is considered "not evaluated" and the ICAL cannot be used to report any samples that require that compound until the verification passes.
 
-## Setting up the ICAL method on the computer
+# Setting up the ICAL method on the computer
 
-### Regular methods (8260, 524.2, etc.)
+## Regular methods (8260, 524.2, etc.)
 
 When you finish testing the tune and have all the settings saved, save the current method using the month/day you're running the ICAL.
 
 > **Ex:** Old method is `VO67G25` and ICAL is being run on 09/15; new method would be saved as `VO67I15`.
 
-### 8260 supplementary methods (APP IX mostly)
+## 8260 supplementary methods (APP IX mostly)
 
 Setting up APP IX is a bit different because APP IX is still analyzed under the current 8260 method, but it's *processed* using a different method. 
 
 In other words, when you run APP IX ICAL, you don't change the method name to the current month/day when you collect the data points, but you DO save the actual calibration method in Environmental Data Analysis using the conventional method.
 
 > **Ex:** You're running APP IX ICAL. The date is 10/12. 
+> Your 8260 ICAL was run under method `VO06J01`. Your previous APP IX method was named `VO06H16`. 
+> When setting up the ICAL sequence in MSTOP, the DataAcq method should be the same as your current 8260 ICAL (in this example it's `VO06J01`).
+> To set up the APP IX method in Data Analysis, load the previous APP IX method (VO06H16) and save THAT method as the current method (`VO06J12`).
 
-Your 8260 ICAL was run under method `VO06J01`. Your previous APP IX method was named `VO06H16`. 
-
-When setting up the ICAL sequence in MSTOP, the DataAcq method should be the same as your current 8260 ICAL (in this example it's `VO06J01`).
-
-To set up the APP IX method in Data Analysis, load the previous APP IX method (VO06H16) and save THAT method as the current method (`VO06J12`).
 > Do NOT use `VO06J01` to set up your APP IX method because that will copy the compound list from 8260, NOT APP IX.
 
 [picture of correctly formatted APP IX ICAL sequence]
 
-### SIM methods (8260SIM, 1,4-dioxane, 1,2,3-TCPSIM)
+## SIM methods (8260SIM, 1,4-dioxane, 1,2,3-TCPSIM)
 
 These methods are saved in the same way as normal methods, but there's one extra step. Because the SIM method is set to scan for very specific ions, using the regular SIM method would NOT visualize BFB because BFB is not the target ion being scanned for. You need to save a second method specifically set to Scan and use that *only* for evaluating BFB.
 
@@ -39,7 +37,20 @@ These methods are saved in the same way as normal methods, but there's one extra
 
 **Note:** Be careful when making changes to SIM ICALs. Normally, we save modifications to a method with `A` appended to the method name, but doing so for SIM would overwrite the Scan method for that ICAL. _Never_ save SIM ICALs with an `A` at the end.
 
-## How to prepare levels
+## Running multiple methods in a single day
+If we start ICAL early enough, sometimes it is possible to run multiple ICALs in one day. The naming convention for that depends on what you're running. Be careful not to overwrite the second ICAL if you need to save the first method under a new name.
+
+### Normal methods
+We usually append an `A` to the method name if it's the second ICAL being run that day. This is especially common when running an APP IX ICAL in the same day as an 8260 ICAL. This applies for all methods that *only require one method name*. 
+
+> Ex: The first ICAL is `VO01J25`. If you run a second ICAL that day, the second method would be named `VO01J25A`.
+
+### SIM methods
+Since `A` is already being used by the Scan method for the SIM ICAL, we can't append an `A` at the end for the second ICAL. Instead, we use the *next day's* naming for the second ICAL.
+
+> Ex: First SIM ICAL is named `VOF5E23` and `VOF5E23A` respectively. The second ICAL would be named `VOF5E24` (and `VOF5E24A` if running SIM).
+
+# How to prepare levels
 
 Generally, we'll grab the previous ICAL's run log and use that as a reference for the amount of standard to spike for each level. Be careful when referencing previous ICALs though, because:
 
@@ -280,7 +291,7 @@ The run log should have either one or two columns with numbers written down in e
 </details>
 For all ICALs *except* 8260SIM we use SmartWater to prepare the levels because compound recovery is better with SmartWater.
 
-## When to prepare each level
+# When to prepare each level
 
 I usually prepare levels in sets of two. For example, I prepare levels 3 and 4 when the second level is purging. You can also do it one at a time, but I prefer doing them in sets to minimize the amount of times I need to get up. Don't prepare all of the levels at once unless you're running the ICAL overnight because some compounds (vinyl acetate, 2,2-dichloropropane) degrade over time.
 
