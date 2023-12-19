@@ -1,12 +1,12 @@
 # Creating ICAL folder in directory
 1. Copy `RR` files and `LIST.TXT` (can be found under the Method folder on your instrument; usually under `C:\HPCHEM\1\METHODS`).
-> Make sure you also generated a `RR` file for the BFB tune.
+> Make sure you also generated a RR file for the BFB tune (file size should be 2 KB).
 
-> Only copy the `RR` files you need. Extra `RR` files will cause `VOF5F8` to fail.
+> Only copy the RR files you need. Extra RR files will cause `VOF5F8` to fail.
 2. Create new folder in the ICAL directory (`R:\CAL\8260\[YEAR]\[ICAL NAME]`).
 
 # Preparing ICAL files for finalizing
-3. Move `RR` files and `LIST.TXT` to ICAL folder.
+3. Move RR files and `LIST.TXT` to ICAL folder.
 > Important to copy the `LIST.TXT` file or else `VOF5F8` will fail.
 4. Copy `[ICAL NAME].ICL` from the previous ICAL and rename it to the current ICAL.
 
