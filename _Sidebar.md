@@ -20,5 +20,5 @@
 [stdprep]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Preparing-Standards
 [troubleshooting]:https://github.com/vivianlu9/EMAX_VOA/wiki/Troubleshooting
 [labbkup]: https://github.com/vivianlu9/EMAX_VOA/wiki/Lab-Backup
-[formgeneration]: https://github.com/vivianlu9/EMAX_VOA/wiki/Generating-Forms\
+[formgeneration]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Generating-Forms
 [VOA]: https://github.com/vivianlu9/EMAX_VOA/wiki/VOA-Analysis-Methods
