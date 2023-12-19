@@ -7,7 +7,7 @@ Make sure to read the SOP for this method before starting this analysis. I may u
 We always use DI water when preparing QC in this department. Make sure the water you’re using has a reagent water ID and that the water’s been tested before using it. The ID is written on a green label affixed to the side of the sink. Depending on the instrument, you may need to run a rinse or two before analyzing the instrument blank due to carryover.
 
 # Before Starting
-Check the DCC from the previous day to see if any target analyte responses are failing. You may need to troubleshoot before starting for the day. See [Troubleshooting]() for general advice.
+Check the DCC from the previous day to see if any target analyte responses are failing. You may need to troubleshoot before starting for the day. See [Troubleshooting](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Troubleshooting) for general advice.
 
 # Standards
 All instruments use the same base set of standards, with the more uncommon analytes being analyzed only on specific instruments or ICALs. The base standards are:
@@ -22,7 +22,7 @@ The uncommon standards are:
 * FREON
 * FREON114
 
-Check the standards logbook for instructions on preparation. 
+Check the standards logbook or [here](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Preparing-Standards#stock-solution-prep-amounts) for instructions on preparation. 
 
 ## APP IX
 Some compounds are analyzed under 8260, but the main 8260 mix doesn’t have them so we run a separate ICAL for them. We call this method APP IX. It’s still run under the same method name as 8260 but we use a special standard mix that contains the specific compounds missing from the 8260 mix. We also use this ICAL to calibrate for compounds that have poor visualization when run alongside the regular 8260 mix. These standards are:
@@ -30,7 +30,7 @@ Some compounds are analyzed under 8260, but the main 8260 mix doesn’t have the
 * FREON
 * 2-butanol
 
-Check the standards logbook for instructions on preparation.
+Check the standards logbook or [here](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Preparing-Standards#app-ix) for instructions on preparation.
 
 # Prepping QC
 QC can be prepared fairly early before analysis (about an hour in advance is fine for beginning QC). However, there are specific compounds that are temperature-sensitive; be mindful of that when timing your preparation (especially for closing DCC). Try not to prepare QC too early if these compounds are target analytes:
