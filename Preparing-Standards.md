@@ -1,4 +1,63 @@
-# Quick Guide to Standard Prep
+# How to Prepare Analytical Standards
+
+## Getting Ready
+We first want to prepare what we need in advance so we don’t spend a bunch of time fumbling around when we start. 
+
+Make sure you get:
+* analytical standard preparation logbook
+* pasteur pipettes
+* rubber bulbs (I like to keep two)
+* 2mL amber vials
+* vial of **clean** methanol (different vial from the methanol you use for rinsing syringes)
+* (optional) standards tray
+
+> If you can’t find the logbook, someone probably forgot to put it away again so do a lap around the room to see if it’s at anyone’s workstation (or ask around).
+
+> Extra pipettes and amber vials are kept under the table with the COC logbooks (above the paper reams).
+
+Pull up the previous page where the standard prep was written to use as a reference when preparing new standards. I like to copy/write the information as an entry in the newest logbook when possible to save time later.
+
+> Ex: if you’re preparing CS2 (1°), look up the previous entry for CS2 (1°) preparation as reference.
+
+## Transferring Stock Standards
+1. Pull out the stock standard ampoule(s) you need as well as standard label(s). Make sure to cross out the number on the side so stock count is accurate.
+2. Place the standard label on a clean 2mL vial.
+3. Attach a rubber bulb to a *clean* Pasteur pipette.
+4. Crack the standard ampoule open. You can do it by hand or use a vial cracker to help.
+
+> I do it by hand because it’s faster but I’ve also sliced my thumb doing this before so be careful. The cracker is safer but it’s also bulky which is why I don’t use it.
+
+5. Transfer the stock standard by *completely* depressing the rubber bulb before quickly drawing up the standard and transferring it to the labeled vial. Cap the vial immediately.
+
+## Preparing Standards
+1. Get a volumetric flask (either 10mL or 2mL depending on what you’re preparing).
+2. Attach a rubber bulb to a clean Pasteur pipette. 
+3. Rinse the volumetric flask by transferring methanol with the pipette, capping the flask, then inverting it a few times. Dump the methanol into a waste beaker. (I like to do this at least twice).
+
+4. Transfer a small amount of *clean* methanol to the volumetric flask. Keep the flask capped when not in use.
+
+> The added methanol acts as a solvent for the stock standard so there is minimal evaporation during preparation. In other words, not doing this will increase the amount of stock standard you lose to evaporation when exposed to air (which will affect the final concentration).
+
+5. Draw up the required aliquot of stock standard using a syringe, then quickly transfer the aliquot to the volumetric flask.
+6. Fill up the remaining volume with clean methanol, The *bottom* of the meniscus should reach the *top* of the line on the volumetric flask.
+7. Invert the flask a few times *after* filling to the line.
+8. Transfer the final solution to 2mL amber vial(s) using a *clean* Pasteur pipette. Label the vials with a Sharpie.
+
+>  Also number the vials by transfer order if it’s GAS (the further into the sequence, the lower the concentration tends to be).
+
+9. Fill out the next entry in the standard logbook with all the required information. 
+> Especially important to write down the stock standard ID for traceability during audit/ICAL.
+
+## Making Standard Labels
+1. Get a sheet of square labels from the main table.
+2. Go to the computer and open the Microsoft Word file named “Std labels” or “Std labels (8 columns)”.
+3. Follow the previous standard label format to input the new standard information. Make sure you start the new entry at the next label on the sheet.
+4. Print the labels using Tray 1 on the printer by T94. Make sure the labels are facing upward.
+5. Cut the top and bottom white space from the label, then affix it to the vials with tape.
+
+> If the standard is 2°, highlight the label before taping.
+
+# Stock Solution Prep Amounts
 
 ## 8260 1° Standards
 
