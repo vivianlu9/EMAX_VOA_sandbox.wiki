@@ -3,8 +3,12 @@ As soon as your ICAL levels are finished running, you can start processing. You 
 
 Note: I might use responses and levels interchangeably in this page. They mean the same thing. Also make sure to save often so you don't lose progress.
 
-# ChemStation vs. Agilent
-Processing ICALs on ChemStation and Agilent is largely the same; the only differences are in what causes the update time to change and saving progress when editing compounds. If you know how to process an ICAL in ChemStation, it's not much of a jump going to Agilent.
+# Processing ICAL
+[ChemStation](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Processing-ICAL/#chemstation)
+
+[Agilent](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Processing-ICAL/#agilent)
+
+***
 
 ## ChemStation
 1. Pull up the sequence for your ICAL. Recalculate all levels (`Quant > Calculate/Generate Report`).
@@ -78,10 +82,11 @@ After that, go to `ConCal > Evaluate Data File as Continuing Cal to Screen` to c
 
 14. Print out the response factors sheet by going to `InitCal > Response Factors to Printer`. The update time at the top of the sheet should match the update time you see when you recalculate each ICAL level. See [Troubleshooting](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Troubleshooting#chemstation) if it's not matching. 
 
-15. Generate the List Compounds file to screen (printing it out now is optional, but I don't usually print it until the ICAL is finalized).
+15. Generate the `List Compounds` file to screen (printing it out now is optional, but I don't usually print it until the ICAL is finalized).
 
 ## Agilent
-1. Pull up the sequence for your ICAL. Recalculate all levels (`Quantitation > Calculate/Generate Report`). Alternatively, click this icon to calculate to screen.
+1. Pull up the sequence for your ICAL. Recalculate all levels (`Quantitation > Calculate/Generate Report`). 
+> Alternatively, click this icon ![calc](https://github.com/vivianlu9/EMAX_VOA_sandbox/assets/153040655/4039b27a-c5de-4e32-ba6c-f2792db2eabf) to calculate to screen. 
 2. Check the integration for all compounds in all levels to see if the integrations need to be adjusted. Adjust as needed.
 > [**How to fix integrations**](https://github.com/vivianlu9/EMAX_VOA/wiki/Compound-Integrations)
 3. Go to `Initial Calibration > Global Update > Set Curve Fit Type > Average Response Factors`.
@@ -90,9 +95,16 @@ After that, go to `ConCal > Evaluate Data File as Continuing Cal to Screen` to c
 6. Go to `Initial Calibration > Update Levels`.
 7. Select `Recalibrate`, set the calibration level ID to the ICAL level, and check `Replace`. **Repeat this process for all levels.**
 > When you reach the midpoint level, also check `Update Retention Time` and `Replace Qualifier Ion Relative Responses`. Like with ChemStation, it might take a few tries for the qualifier ions to update properly.
+
+![updatelvls](https://github.com/vivianlu9/EMAX_VOA_sandbox/assets/153040655/6e488984-7be6-4b4b-aee8-65220f7e446a)
+
 8. Update the reference spectra and continuing ISTD responses.
 9. Go to `Initial Calibration > Edit Compounds` and delete responses from each compound if needed to improve the calibration curve. If none of the curve fit types are passing, troubleshoot and rerun ICAL if needed. 
 > Unlike with ChemStation, the software DOES NOT save your progress after each compound; it only saves when you click OK. Make sure you save often or else you'll have to restart from the last save point.
+
+![cmpd3](https://github.com/vivianlu9/EMAX_VOA_sandbox/assets/153040655/155de2d9-5269-4205-b508-69753aa9c3b1)
+
+
 10. Go back to each level and check that the qualifier ions are passing for each compound. If a qualifier ion is failing (it'll have a `#` sign next to it), delete that level from the ICAL *unless* it's LOQ. If it is, ask Diem to check if she can fix it. 
 11. Check compound recoveries for each level to see if they're within 70-130 (*for 8260C*). To check, go to `ConCal > Edit Continuing Calibration Criteria` and set the `Calibration Level ID` to the level you're currently checking. 
 
@@ -104,7 +116,7 @@ After that, go to `ConCal > Evaluate Data File as Continuing Cal to Screen` to c
 
 14. Print out the response factors sheet by going to `InitCal > Response Factors to Printer`. The update time at the top of the sheet should match the update time you see when you recalculate each ICAL level.
 
-15. Generate the List Compounds file to screen.
+15. Generate the `List Compounds` file to screen.
 
 ***
 
