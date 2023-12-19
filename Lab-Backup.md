@@ -9,7 +9,7 @@ Data backup should be done **_AT LEAST_** once per week. Highly highly do not re
 3. Copy data in the `C:` drive to the corresponding folders in the backup folder. 
 > You **_ESPECIALLY_** need to back up the Data and Method files because losing the data for those two will cause us the biggest problems. The `RR` files and sequence files are less of a priority since those can be regenerated provided you have the data files.
 
-**Extra steps for F4, F5, E2, J1 only:**
+### Extra steps for F4, F5, E2, J1 only:
 
 The computers on those instruments aren't connected to the network, so you have to manually copy the files to a USB stick and transfer it to a computer that *is* connected to the network drive. 
 
