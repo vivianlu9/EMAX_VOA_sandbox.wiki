@@ -60,7 +60,7 @@ Check the run log in Instrument Control. If it says any error along the lines of
 
 [Checking filaments](https://github.com/vivianlu9/EMAX_VOA/wiki/Checking-filaments)
 
-[Opening the MS]()
+[Opening the MS](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Opening-the-Instrument)
 
 ## The filament is fine, but the data looks weird?
 Sometimes, the computer will collect data but the data is blank or the responses look significantly lower than usual. This usually indicates an issue when purging the sample (didn't purge, needle plugged, foaming sample, etc).
