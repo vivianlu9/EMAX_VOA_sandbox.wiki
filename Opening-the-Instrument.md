@@ -98,7 +98,7 @@ Same process as [detailed above](https://github.com/vivianlu9/EMAX_VOA_sandbox/w
 > Let the parts cool down before reassembling.
 [insert pictures here]
 
-##Restarting the GC/MS
+## Restarting the GC/MS
 11. Reinsert the ion source into the unit, then reconnect all cables. Make sure you reconnect *all* the cables and that they’re connected in the right order, otherwise you’ll get errors when trying to pump down later.
 12. Close the side unit (making sure it’s pressed down tightly) then reconnect the vacuum pump. Hold the side unit in place until the vacuum seal is holding it in place. Alternatively, you can screw the side piece in to hold the side unit in place if there’s nobody around to help you with reconnecting the vacuum pump. Let the vacuum pump run for ~5 minutes.
 13. Turn on the MS using the power switch at the bottom.
