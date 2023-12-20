@@ -11,6 +11,7 @@
 * [Troubleshooting][troubleshooting]
 * [Tuning the Instrument][tune]
 * [Cleaning Ion Source][cleaningsource]
+* [Changing Oil][oilchange]
 
 # Processing Reports
 * [Data Reduction][datareduction]
@@ -28,3 +29,4 @@
 [VOA]: https://github.com/vivianlu9/EMAX_VOA/wiki/VOA-Analysis-Methods
 [tune]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Tuning-the-Instrument
 [cleaningsource]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Opening-the-Instrument
+[oilchange]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Vacuum-Pump-Oil
