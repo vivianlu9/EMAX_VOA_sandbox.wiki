@@ -1,8 +1,8 @@
 We usually open the instrument when we need to perform maintenance on it (changing filaments, cleaning ion source, etc). We try to do this as infrequently as possible because it takes at least a day for the instrument to equilibrate (it’s also a lot of work as you can see below).
 
-[HPChem](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/#hpchem)
+[HPChem](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Opening-the-Instrument#hpchem)
 
-[Agilent](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/#agilent)
+[Agilent](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Opening-the-Instrument#agilent)
 
 # HPChem
 ## Preparation
@@ -86,5 +86,7 @@ We usually open the instrument when we need to perform maintenance on it (changi
 8. Pull the side board open to expose the unit.
 9. Unplug the cables connected to the ion source.
 > I recommend you take a picture beforehand because it looks like a tentacle monster.
+
+![IMG_8818 Small](https://github.com/vivianlu9/EMAX_VOA_sandbox/assets/153040655/978b8c6f-113e-4b2f-9ea6-f16f2b04c85b)
 
 10. Remove the screws holding the ion source in place.
