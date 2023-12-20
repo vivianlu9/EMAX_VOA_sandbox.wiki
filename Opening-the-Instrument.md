@@ -90,3 +90,17 @@ We usually open the instrument when we need to perform maintenance on it (changi
 ![IMG_8818 Small](https://github.com/vivianlu9/EMAX_VOA_sandbox/assets/153040655/978b8c6f-113e-4b2f-9ea6-f16f2b04c85b)
 
 10. Remove the screws holding the ion source in place.
+
+## Cleaning the Ion Source
+Same process as [detailed above](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Opening-the-Instrument#cleaning-the-ion-source).
+
+## Reassembling the Ion Source
+> Let the parts cool down before reassembling.
+[insert pictures here]
+
+##Restarting the GC/MS
+11. Reinsert the ion source into the unit, then reconnect all cables. Make sure you reconnect *all* the cables and that they’re connected in the right order, otherwise you’ll get errors when trying to pump down later.
+12. Close the side unit (making sure it’s pressed down tightly) then reconnect the vacuum pump. Hold the side unit in place until the vacuum seal is holding it in place. Alternatively, you can screw the side piece in to hold the side unit in place if there’s nobody around to help you with reconnecting the vacuum pump. Let the vacuum pump run for ~5 minutes.
+13. Turn on the MS using the power switch at the bottom.
+14. Go to `Vacuum` > `Pump Down`. Wait for the instrument to pump down.
+> If the computer is throwing up errors at this point, you either forgot to connect a cable or the cables were connected in the wrong order. Vent the instrument and check the connections. If all connections are correct, it is possible that one of the circuits in the board is burnt out and needs replacing. Ask Robert for help if that happens.
