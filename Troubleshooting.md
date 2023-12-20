@@ -4,25 +4,48 @@ Sometimes things just don't work in the lab. This page will (hopefully) document
 When this happens, the easiest solution to try first is to change your standards. If all of the compounds are trending high, change your IS/SS. If specific compounds are trending low but the rest are fine, you may need to make other adjustments. 
 
 If these compounds are low, change your KET-AA:
-> acrolein, acrylonitrile, acetone, 2-butanone, 4-methyl-2-pentanone, 2-hexanone
+> * acrolein
+> * acrylonitrile
+> * acetone
+> * 2-butanone
+> * 4-methyl-2-pentanone
+> * 2-hexanone
 
 If these compounds are low, change your GAS:
-> dichlorodifluoromethane, chloromethane, vinyl chloride, bromomethane, chloroethane, trichlorofluoromethane, vinyl acetate
+> * dichlorodifluoromethane
+> * chloromethane
+> * vinyl chloride
+> * bromomethane
+> * chloroethane
+> * trichlorofluoromethane
+> * vinyl acetate
 
 If this compound is low, change your CS2:
-> carbon disulfide
+> * carbon disulfide
 
 If these compounds are low, change your 4 ADD:
-> methyl acetate, cyclohexane, methylcyclohexane, 2-butanol
+> * methyl acetate
+> * cyclohexane
+> * methylcyclohexane
+> * 2-butanol
 
 If these compounds are low even after changing standards:
-> acrolein, 2-chloroethyl vinyl ether (2-cleve), methyl tert-butyl ether (MTBE), ethyl tert-butyl ether (ETBE), isopropyl ether (DIPE), tert-amyl methyl ether (TAME), tert-butyl alcohol (TBA), ethyl methacrylate, trans-1,4-dichloro-2-butene, napthalene
+> * acrolein 
+> * 2-chloroethyl vinyl ether (2-cleve)
+> * methyl tert-butyl ether (MTBE)
+> * ethyl tert-butyl ether (ETBE)
+> * isopropyl ether (DIPE)
+> * tert-amyl methyl ether (TAME)
+> * tert-butyl alcohol (TBA)
+> * ethyl methacrylate
+> * trans-1,4-dichloro-2-butene
+> * napthalene
 
 1. Change the trap (use a new trap)
 2. Change the water management
 3. Change the transfer line (most likely need to ask Diem or Robert to help you with this)
 
-Usually the first will work for the oxygenates (the ethers and TBA) but not always. Changing the trap and water management might help with acrolein, trans-1,4 and 2-cleve recovery, but if that doesn't work the most likely solution is to change the transfer line (very much a last resort).
+Usually the first will work for the oxygenates (the ethers and TBA). Changing the trap and water management might help with acrolein, trans-1,4 and 2-cleve recovery, but if that doesn't work the most likely solution is to change the transfer line (very much a last resort).
 
 ## Other Adjustments
 I don't like doing this because doing this makes it harder for other people to prep QC for your instrument, but if all of the above doesn't work, it is possible to adjust the spiking ratios of your standards to make the DCC pass. 
@@ -103,3 +126,9 @@ Sometimes, the update time gets "stuck" and the update time shown when the data 
 When this happens, you just have to remember to recalculate all the data before you proceed with data reduction. There's no permanent fix for this unfortunately, but on the bright(?) side this problem usually resolves itself the next time you process an ICAL for that method. 
 
 If it helps you to remember, you can write down the correct update time/date for that ICAL on a sticky note and leave it on the monitor as a reminder to check.
+
+# Instrument Blank Contamination?
+* If you see chloroform, the water filter probably needs to be changed. Inform the supervisor so they can arrange a filter replacement.
+* If you see styrene and the vials are from a brand new shipment, the vials need to be baked before using. Inform the supervisor so they can tell the sample custodian to bake the vials.
+* If you see anything else and the samples from the previous day had extremely high responses for that analyte, the instrument itself is contaminated and you need to run rinses to flush out the contamination. In extreme cases, you may even need to change the trap and transfer line. **Do not analyze samples until the contamination is gone.**
+> Adding 100uL of methanol to the rinse helps with cleaning up the instrument faster. Do not add more than 100uL; it will cause the instrument to stop running.
