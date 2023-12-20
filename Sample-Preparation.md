@@ -53,7 +53,11 @@ For this sample, we would analyze the initial run at 5x because 100ppb x 100 = 1
 For this sample, we would analyze the initial run at 25x. At 5x the value would be 29,520ppb and at 10x the value would be 14,760ppb (both over 10,000ppb).
 
 ## Screenings
-Some projects are known to be extremely dirty, or are found to be extremely dirty when analyzed. We run screenings on those projects to save time and minimize reruns/downtime from instrument contamination. For screening, we analyze all samples at 50x on any working instrument. No QC is required for screening data, so we tend to run the samples on instruments that need to be flushed, instruments that cannot pass QC requirements for the project, or at the end of the sequence on an active instrument. We then take a sheet to write down the calculated recoveries for each sample at 1x. From here, we calculate what dilution factors to run each sample at.
+Some projects are known to be extremely dirty, or are found to be extremely dirty when analyzed. We run screenings on those projects to save time and minimize reruns/downtime from instrument contamination. 
+
+For screening, we analyze all samples at 50x on any working instrument. No QC is required for screening data, so we tend to run the samples on instruments that need to be flushed, instruments that cannot pass QC requirements for the project, or at the end of the sequence on an active instrument. 
+
+We then take a sheet to write down the calculated recoveries for each sample at 1x. From here, we calculate what dilution factors to run each sample at.
 
 > Screening requires us to use one of the provided vials for analysis, meaning we only have two vials left for actual analysis. When picking vials for screening, try to use the vials with the largest bubbles (>6mm). We only use the screening vial for analysis as a last resort.
 
