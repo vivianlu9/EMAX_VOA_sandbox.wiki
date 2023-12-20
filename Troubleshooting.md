@@ -72,7 +72,7 @@ Sometimes the autosampler will move the vial to the soil cup but there was a pro
 If the responses are significantly lower than usual, it's most likely one of three possibilities:
 1. Bad IS/SS spike
 2. [Low purge flow](https://github.com/vivianlu9/EMAX_VOA/wiki/Purge-Flow)
-3. [Foaming sample or matrix interference](https://github.com/vivianlu9/EMAX_VOA/wiki/Foaming-slimy-samples)
+3. [Foaming sample or matrix interference](https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Sample-Preparation#foamingslimy-samples)
 
 These are less common, but may also happen:
 
