@@ -13,13 +13,13 @@
 * [Cleaning Ion Source][cleaningsource]
 
 # Processing Reports
-* [Environmental Data Analysis][dataanalysis]
+* [Data Reduction][datareduction]
 * [Data Backup][labbkup]
 * [Form Generation][formgeneration]
 
 [intro]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
 [overview]: https://github.com/vivianlu9/EMAX_VOA/wiki/Overview-of-Work-Station
-[dataanalysis]: https://github.com/vivianlu9/EMAX_VOA/wiki/Environmental-Data-Analysis
+[datareduction]: https://github.com/vivianlu9/EMAX_VOA/wiki/Data-Reduction
 [ical]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
 [stdprep]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Preparing-Standards
 [troubleshooting]:https://github.com/vivianlu9/EMAX_VOA/wiki/Troubleshooting
