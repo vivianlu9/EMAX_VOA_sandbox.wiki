@@ -12,6 +12,7 @@
 * [Tuning the Instrument][tune]
 * [Cleaning Ion Source][cleaningsource]
 * [Changing Oil][oilchange]
+* [Changing Trap][trap]
 * [Changing Water Management][wm]
 
 # Processing Reports
@@ -31,4 +32,5 @@
 [tune]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Tuning-the-Instrument
 [cleaningsource]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Opening-the-Instrument
 [oilchange]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Vacuum-Pump-Oil
-[wm]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Water-Management
+[trap]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Sample-Concentrator#changing-trap
+[wm]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Sample-Concentrator#changing-water-management-4560-only
