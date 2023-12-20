@@ -4,6 +4,7 @@
 
 # Sample Analysis
 * [VOA Analysis Methods][VOA]
+* [Preparing Samples][samprep]
 * [ICAL][ical]
 * [Standard Prep][stdprep]
 
@@ -23,6 +24,7 @@
 [intro]: https://github.com/vivianlu9/EMAX_VOA/wiki/Introduction
 [overview]: https://github.com/vivianlu9/EMAX_VOA/wiki/Overview-of-Work-Station
 [datareduction]: https://github.com/vivianlu9/EMAX_VOA/wiki/Data-Reduction
+[samprep]: https://github.com/vivianlu9/EMAX_VOA/wiki/Sample-Preparation
 [ical]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
 [stdprep]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Preparing-Standards
 [troubleshooting]:https://github.com/vivianlu9/EMAX_VOA/wiki/Troubleshooting
