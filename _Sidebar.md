@@ -1,6 +1,3 @@
-# Home
-* [Introduction][intro]
-
 # Sample Analysis
 * [VOA Analysis Methods][VOA]
 * [Preparing Samples][samprep]
