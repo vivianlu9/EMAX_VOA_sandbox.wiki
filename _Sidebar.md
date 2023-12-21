@@ -22,9 +22,7 @@
 * [Data Backup][labbkup]
 * [Form Generation][formgeneration]
 
-[autosampler]:
 [concentrator]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Sample-Concentrator
-[mstop]:
 [datareduction]: https://github.com/vivianlu9/EMAX_VOA/wiki/Data-Reduction
 [samprep]: https://github.com/vivianlu9/EMAX_VOA/wiki/Sample-Preparation
 [ical]: https://github.com/vivianlu9/EMAX_VOA/wiki/ICAL
