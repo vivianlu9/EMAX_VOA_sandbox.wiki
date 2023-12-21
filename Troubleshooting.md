@@ -132,3 +132,8 @@ If it helps you to remember, you can write down the correct update time/date for
 * If you see styrene and the vials are from a brand new shipment, the vials need to be baked before using. Inform the supervisor so they can tell the sample custodian to bake the vials.
 * If you see anything else and the samples from the previous day had extremely high responses for that analyte, the instrument itself is contaminated and you need to run rinses to flush out the contamination. In extreme cases, you may even need to change the trap and transfer line. **Do not analyze samples until the contamination is gone.**
 > Adding 100uL of methanol to the rinse helps with cleaning up the instrument faster. Do not add more than 100uL; it will cause the instrument to stop running.
+
+# Compound peaks look weird
+* The trap probably needs to be changed if the peaks are splitting (especially common with trichlorofluoromethane).
+* If the alcohol peaks are dragging and you ran a foaming sample, change the water management.
+* If the peaks look fine but the retention time is shifted significantly (>0.16min), run the sample at a dilution factor (start at 5x). The sample probably has matrix interference that’s causing the retention time to shift.
