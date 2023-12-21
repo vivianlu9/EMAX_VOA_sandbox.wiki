@@ -4,8 +4,6 @@ There are three different types concentrators in this lab. The main two you'll b
 
 [insert picture of concentrators here; combine into one image file if possible]
 
-They perform the same functions, but each one has its own quirks that make operating them easy/difficult in different ways.
-
 ## OI Analytical 4560 Concentrator
 
 We're slowly replacing these concentrators because it's so old that you can't buy replacement parts for it anymore. In some ways though, it's easier to use than the newer ones. The main functions you need to know are:
