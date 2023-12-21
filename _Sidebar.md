@@ -1,7 +1,7 @@
-# Overview
-* [Autosampler][autosampler]
+# Home
+* Autosampler
 * [Concentrator][concentrator]
-* [MSTOP][mstop]
+* MSTOP
 
 # Sample Analysis
 * [VOA Analysis Methods][VOA]
