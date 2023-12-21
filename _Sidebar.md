@@ -1,6 +1,5 @@
 # Home
 * [Introduction][intro]
-* [Overview][overview]
 
 # Sample Analysis
 * [VOA Analysis Methods][VOA]
