@@ -1,5 +1,5 @@
 # Home
-* Autosampler
+* [Autosampler][archon]
 * [Concentrator][concentrator]
 * MSTOP
 
@@ -22,6 +22,7 @@
 * [Data Backup][labbkup]
 * [Form Generation][formgeneration]
 
+[archon]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Autosampler-(Archon)
 [concentrator]: https://github.com/vivianlu9/EMAX_VOA_sandbox/wiki/Sample-Concentrator
 [datareduction]: https://github.com/vivianlu9/EMAX_VOA/wiki/Data-Reduction
 [samprep]: https://github.com/vivianlu9/EMAX_VOA/wiki/Sample-Preparation
