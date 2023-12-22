@@ -1,7 +1,7 @@
 # Home
 * [Autosampler][archon]
 * [Concentrator][concentrator]
-* MSTOP
+* Instrument Control
 
 # Sample Analysis
 * [VOA Analysis Methods][VOA]
